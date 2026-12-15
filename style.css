@@ -283,9 +283,15 @@ a {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
   list-style: none;
+}
+
+@media (min-width: 800px) {
+  .products {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .product-card {
@@ -355,6 +361,7 @@ a {
 }
 
 .product-button {
+  min-height: 44px;
   margin-top: 14px;
   padding: 9px 14px;
   border: 1px solid var(--line);
@@ -363,6 +370,11 @@ a {
   font: inherit;
   font-size: 12px;
   cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid #1a56db;
+  outline-offset: 2px;
 }
 
 .loading-message,
@@ -535,7 +547,6 @@ a {
   }
 
   .products {
-    grid-template-columns: 1fr;
     gap: 28px;
   }
 
