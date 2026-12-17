@@ -5,7 +5,7 @@ README.md 를 만들어 줘. 아래 순서로 쉬운 한국어로 써 줘. 없�
 - 준비: Windows, VS Code, Node.js 22 이상, Git
 - 실행: VS Code Copilot에게 "이 쇼핑몰을 내 컴퓨터에서 볼 수 있게 띄워 줘"라고 요청 (또는 터미널에서 npm start 실행 → 터미널에 표시된 로컬 서버 주소 열기). index.html 을 더블클릭해 열지 않음
 - 테스트: npm test (PowerShell 에서 막히면 npm.cmd test), 테스트 20개
-- 배포: Azure Static Web Apps. 앱 위치, 출력 위치, skip_app_build 값은 .github/workflows 안의 Azure 배포 파일에 적힌 실제 값 그대로 적어 줘. 배포 주소 【여기에 내 배포 주소】
+- 배포: Azure Static Web Apps. 앱 위치, 출력 위치, skip_app_build 값은 .github/workflows 안의 Azure 배포 파일에 적힌 실제 값 그대로 적어 줘. 배포 주소 【[여기에 내 배포 주소](https://github.com/cat951105-source)】
 - 장애 사례: docs/장애보고서_v2.md 로 링크. 파일이 아직 없으면 링크 옆에 "(15장에서 작성)"이라고만 적어 줘.
 - 한계: 실제 결제·회원·주문 접수 없음. 브라우저의 합계는 보여 주기용이라 실제 서비스는 서버에서 다시 계산해야 함.
 다른 파일은 건드리지 마. 다 되면 main 에 올려 줘.
